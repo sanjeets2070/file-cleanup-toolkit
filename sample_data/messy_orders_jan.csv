@@ -1,0 +1,9 @@
+Order ID,Customer Name,Mobile,Email ID,Order Date,Product,Total,City
+ord-1001,  aarav   mehta ,98765 43210,Aarav.Mehta@Example.com ,05/01/2026,cotton shirt,"Rs. 1,299",new delhi
+ORD-1002,Priya SHARMA,+91-91234-56789,priya.sharma@example.com,2026-01-07,denim jacket,"₹2,450",GURUGRAM
+ORD-1003,rohan verma,09876501234,rohan.verma@example,7 Jan 2026,polo tshirt,850,noida
+ord-1001,Aarav Mehta,9876543210,aarav.mehta@example.com,05/01/2026,Cotton Shirt,1299,New Delhi
+ORD-1004,sneha  kapoor,0091 99887 76655,,12-01-2026,Track pants,Rs 699.50,faridabad
+ORD-1005,Karan Malhotra,12345,karan.m@example.com,15.01.2026,hoodie,"₹1,899",delhi
+ORD-1006,Neha Gupta,7012345678,NEHA.GUPTA@EXAMPLE.COM,not available,kurta set,"Rs. 1,150",Ghaziabad
+ORD-1007,vikram singh,8123456789,vikram.singh@example.com,20/01/2026,leather belt,,new delhi
